@@ -8,32 +8,32 @@
 
 ## 2. Team Management Plan
 ### This section will define how the team will be managed.   
-### a)	Team Leadership: Austin will be the team leader for the entire project.
-### b)	Task Assignments: Tasks will be assigned and distributed evenly based on the student’s experience/skills and workload.
-### c)	Communication Platforms: Slack for instant messaging, Google Drive for documentation in progress, GitHub for the team wiki and code versioning.
-### d)	Documentation:
+###  a) Team Leadership: Austin will be the team leader for the entire project.
+###  b)	Task Assignments: Tasks will be assigned and distributed evenly based on the student’s experience/skills and workload.
+###  c)	Communication Platforms: Slack for instant messaging, Google Drive for documentation in progress, GitHub for the team wiki, and code versioning.
+###  d)	Documentation:
 ### All documentation for each following deadline by individuals must be finished by Sunday evening if possible and shared in the Google Drive folder. Angelique and Brett will organize the files and submit them to the team wiki by Sunday evening. One of the team members, or all of the team members if the Canvas assignment requires it, will submit the team’s deliverables to Phil by Sunday before the deadline.
 ### e)	Change Management: 
 ### i)	Git
-### (i)	At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: “feature/name-of-task”.
-### (ii)	After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.
-### (iii)	Any merge conflicts must be fixed by everyone involved in the PR before merging them into the master branch.
+###    (i)   At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: > feature/name-of-task.
+###    (ii)  After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.
+###    (iii) Any merge conflicts must be fixed by everyone involved in the PR before merging them into the master branch.
 ### ii)	Documents
-### (i)	Documents that require simultaneous collaboration will be done in the Google Drive collaboration folder. Once finished, they will be copied over to the GitHub repo’s wiki, where any modifications can be made individually.
+###    (i)   Documents that require simultaneous collaboration will be done in the Google Drive collaboration folder. Once finished, they will be copied over to the GitHub repo’s wiki, where any modifications can be made individually.
 
 ## 3. Team Members / Skills Inventory
 ## ●	Angelique:
-### ○	GitHub owner and developer.
-### ○	Experience with React, frontend and backend dev, and JS.
+###   ○	  GitHub owner and developer.
+###   ○	  Experience with React, frontend and backend dev, and JS.
 ## ●	Miguel:
-### ○	Q&A lead and developer.
-### ○	Experience with React, React Native, primarily frontend, JSX, and JS.
+###   ○	  Q&A lead and developer.
+###   ○	  Experience with React, React Native, primarily frontend, JSX, and JS.
 ## ●	Brett:
-### ○	Documentation lead and developer.
-### ○	Experience with using APIs and JS. Has touched React Native. Has done complex merges in Git.
+###   ○	  Documentation lead and developer.
+###   ○	  Experience with using APIs and JS. Has touched React Native. Has done complex merges in Git.
 ## ●	Austin:
-### ○	Project manager and developer.
-### ○	Experience with React, React Native, frontend and backend dev, and JS.
+###   ○	  Project manager and developer.
+###   ○	  Experience with React, React Native, frontend and backend dev, and JS.
 
 ## 4. Team Meetings - Expectations and Responsibilities
 ### Twice a week during our class time [Tuesday and Thursday ~4:10-5-10 PM], and it can also be expanded per members’ request.
