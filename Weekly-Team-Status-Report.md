@@ -1,0 +1,5 @@
+![00 Team Charter Template-1](https://user-images.githubusercontent.com/17532797/82780901-5a999700-9e0d-11ea-9bb3-3dba50260395.jpg)
+![00 Team Charter Template-2](https://user-images.githubusercontent.com/17532797/82780931-6dac6700-9e0d-11ea-85e6-07429e60201b.jpg)
+![00 Team Charter Template-3](https://user-images.githubusercontent.com/17532797/82780944-77ce6580-9e0d-11ea-8570-74859769c3ae.jpg)
+![00 Team Charter Template-4](https://user-images.githubusercontent.com/17532797/82780972-8583eb00-9e0d-11ea-9d76-8921d75f49a6.jpg)
+![00 Team Charter Template-5](https://user-images.githubusercontent.com/17532797/82781007-9896bb00-9e0d-11ea-9bc2-9e1fc5821fa8.jpg)
