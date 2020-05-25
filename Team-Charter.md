@@ -12,10 +12,10 @@
 ###  b)	Task Assignments: Tasks will be assigned and distributed evenly based on the student’s experience/skills and workload.
 ###  c)	Communication Platforms: Slack for instant messaging, Google Drive for documentation in progress, GitHub for the team wiki, and code versioning.
 ###  d)	Documentation:
-### All documentation for each following deadline by individuals must be finished by Sunday evening if possible and shared in the Google Drive folder. Angelique and Brett will organize the files and submit them to the team wiki by Sunday evening. One of the team members, or all of the team members if the Canvas assignment requires it, will submit the team’s deliverables to Phil by Sunday before the deadline.
+### All documentation for each following deadline by individuals must be finished by Sunday at around 7 pm and shared in the Google Drive folder. Angelique (code) and Brett (documentation) will organize the files and submit them to the team wiki by Sunday the deadline. One of the team members, or all of the team members if the Canvas assignment requires it, will submit the team’s deliverables to Phil by Sunday before the deadline.
 ### e)	Change Management: 
 ### i)	Git
-###    (i)   At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: > feature/name-of-task.
+###    (i)   At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: "feature/name-of-task".
 ###    (ii)  After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.
 ###    (iii) Any merge conflicts must be fixed by everyone involved in the PR before merging them into the master branch.
 ### ii)	Documents
