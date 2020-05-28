@@ -100,41 +100,37 @@ Any stopping communication issues or team conflicts should be resolved by the te
 || '''''Team Member - Primary'''''
 || '''''Team Member - Secondary'''''
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Purpose''</span></div>
+|| <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Purpose''</span></div>
 
 
 || <span style="color:#ff0000;">''Brett''</span>
 || <span style="color:#ff0000;">''Angelique''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Management Plan''</span></div>
+|| <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Management Plan''</span></div>
 
 
 || <span style="color:#ff0000;">''Austin''</span>
 || <span style="color:#ff0000;">''Brett''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # 
-## <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Leadership''</span></div>
+|| <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Leadership''</span></div>
 
 
 || <span style="color:#ff0000;">''Austin''</span>
 || <span style="color:#ff0000;">''Brett''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # 
-## <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Task Assignments ''</span></div>
+|| <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Task Assignments ''</span></div>
 
 
 || <span style="color:#ff0000;">''Austin''</span>
 || <span style="color:#ff0000;">''Brett''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # 
-## <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Communication Plan''</span></div>
+|| <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Communication Plan''</span></div>
 
 
 || <span style="color:#ff0000;">''Brett''</span>
 || <span style="color:#ff0000;">''Miguel''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # 
-## <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Documentation''</span></div>
+|| <div style="margin-left:0.55in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Documentation''</span></div>
 
 
 || <span style="color:#ff0000;">''Brett''</span>
@@ -148,31 +144,31 @@ Any stopping communication issues or team conflicts should be resolved by the te
 || <span style="color:#ff0000;">''Austin''</span>
 || <span style="color:#ff0000;">''Brett''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Members / Skills Inventory''</span></div>
+|| <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Members / Skills Inventory''</span></div>
 
 
 || <span style="color:#ff0000;">''Austin''</span>
 || <span style="color:#ff0000;">''Miguel''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Meetings – Expectations and Responsibilities''</span></div>
+|| <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Team Meetings – Expectations and Responsibilities''</span></div>
 
 
 || <span style="color:#ff0000;">''Brett''</span>
 || <span style="color:#ff0000;">''Austin''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # ''Equal Commitment''
+|| ''Equal Commitment''
 
 
 || <span style="color:#ff0000;">''Austin''</span>
 || <span style="color:#ff0000;">''Miguel''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # <div style="margin-left:0.25in;margin-right:0in;">''Quality''</div>
+|| <div style="margin-left:0.25in;margin-right:0in;">''Quality''</div>
 
 
 || <span style="color:#ff0000;">''Angelique''</span>
 || <span style="color:#ff0000;">''Miguel''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| # <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Conflict Management Plan''</span></div>
+|| <div style="margin-left:0.25in;margin-right:0in;"><span style="background-color:transparent;color:#000000;">''Conflict Management Plan''</span></div>
 
 
 || <span style="color:#ff0000;">''Brett''</span>
