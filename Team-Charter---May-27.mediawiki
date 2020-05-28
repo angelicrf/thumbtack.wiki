@@ -32,12 +32,12 @@ This section will define how the team will be managed.
 # <div style="margin-left:0.8752in;margin-right:0in;">Communication Platforms: Slack for instant messaging, Google Drive for documentation in progress, GitHub for the team wiki and code versioning.</div>
 # <div style="margin-left:0.8752in;margin-right:0in;">Documentation: All documentation for each following deadline by individuals must be finished by Sunday at around 7pm and shared in the Google Drive folder. Angelique (code) and Brett (documentation) will organize the files and submit them to the team wiki by Sunday the deadline. One of the team members, or ''all'' of the team members if the Canvas assignment requires it, will submit the team’s deliverables to Phil by Sunday before the deadline.</div>
 #<div style="margin-left:0.8752in;margin-right:0in;">Change Management: </div>
-### <div style="margin-left:1.05in;margin-right:0in;">Git</div>
-#### <div style="margin-left:1.5in;margin-right:0in;">At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: “feature/name-of-task”.</div>
-#### <div style="margin-left:1.5in;margin-right:0in;">After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique or any developers from the team that are assigned to review the pull request will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.</div>
-#### <div style="margin-left:1.5in;margin-right:0in;">Any merge conflicts must be fixed by everyone involved in the PR before merging them into the master branch.</div>
-### <div style="margin-left:1.05in;margin-right:0in;">Documents</div>
-#### <div style="margin-left:1.5in;margin-right:0in;">Documents that require simultaneous collaboration will be done in the Google Drive collaboration folder. Once finished, they will be copied over to the GitHub repo’s wiki, where any modifications can be made individually.</div>
+## <div style="margin-left:1.05in;margin-right:0in;">Git</div>
+### <div style="margin-left:1.5in;margin-right:0in;">At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: “feature/name-of-task”.</div>
+### <div style="margin-left:1.5in;margin-right:0in;">After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique or any developers from the team that are assigned to review the pull request will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.</div>
+### <div style="margin-left:1.5in;margin-right:0in;">Any merge conflicts must be fixed by everyone involved in the PR before merging them into the master branch.</div>
+## <div style="margin-left:1.05in;margin-right:0in;">Documents</div>
+### <div style="margin-left:1.5in;margin-right:0in;">Documents that require simultaneous collaboration will be done in the Google Drive collaboration folder. Once finished, they will be copied over to the GitHub repo’s wiki, where any modifications can be made individually.</div>
 
 <div style="margin-left:0.3in;margin-right:0in;">'''Team Members / Skills Inventory'''</div>
 * <div style="margin-left:0.5in;margin-right:0in;">Angelique:</div>
@@ -51,7 +51,7 @@ This section will define how the team will be managed.
 ** <div style="margin-left:1in;margin-right:0in;">Experience with using APIs and JS. Has touched React Native. Has done complex merges in Git.</div>
 * <div style="margin-left:0.5in;margin-right:0in;">Austin:</div>
 ** <div style="margin-left:1in;margin-right:0in;">Project manager and developer.</div>
-** <div style="margin-left:1in;margin-right:0in;">Experience with React, React Native, frontend and backend dev, and JS.</div>
+** <div style="margin-left:1in;margin-right:0in;">Experience with React, React Native, frontend and backend dev, and JS.</div><br />
 
 
 
@@ -73,7 +73,7 @@ This section will define how the team will be managed.
 
 <div style="margin-left:0.3in;margin-right:0in;">The team leader will decide how to distribute tasks to each member equally that makes the overall commitment for the team to be equivalent for each member. </div>
 
-<div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div>
+<div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div></br>
 
 <div style="margin-left:0in;margin-right:0in;">'''Quality expectations'''</div>
 
