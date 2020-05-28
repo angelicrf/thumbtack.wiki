@@ -29,28 +29,19 @@
 
 
 
-This section will define how the team will be managed. # 
+# This section will define how the team will be managed. 
 ## <div style="margin-left:0.8752in;margin-right:0in;">Team Leadership: Austin will be the team leader for the entire project.</div>
 ## <div style="margin-left:0.8752in;margin-right:0in;">Task Assignments: Tasks will be assigned and distributed evenly based on the student’s experience/skills and workload.</div>
 ## <div style="margin-left:0.8752in;margin-right:0in;">Communication Platforms: Slack for instant messaging, Google Drive for documentation in progress, GitHub for the team wiki and code versioning.</div>
 ## <div style="margin-left:0.8752in;margin-right:0in;">Documentation:</div>
-
-
-
 <div style="margin-left:1.15in;margin-right:0in;">All documentation for each following deadline by individuals must be finished by Sunday at around 7pm and shared in the Google Drive folder. Angelique (code) and Brett (documentation) will organize the files and submit them to the team wiki by Sunday the deadline. One of the team members, or ''all'' of the team members if the Canvas assignment requires it, will submit the team’s deliverables to Phil by Sunday before the deadline.</div># 
 ## <div style="margin-left:0.8752in;margin-right:0in;">Change Management: </div>
 ### <div style="margin-left:1.05in;margin-right:0in;">Git</div>
-#### 
-##### 
-###### <div style="margin-left:1.5in;margin-right:0in;">At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: “feature/name-of-task”.</div>
-###### <div style="margin-left:1.5in;margin-right:0in;">After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique or any developers from the team that are assigned to review the pull request will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.</div>
-###### <div style="margin-left:1.5in;margin-right:0in;">Any merge conflicts must be fixed by everyone involved in the PR before merging them into the master branch.</div>
+#### <div style="margin-left:1.5in;margin-right:0in;">At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: “feature/name-of-task”.</div>
+#### <div style="margin-left:1.5in;margin-right:0in;">After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique or any developers from the team that are assigned to review the pull request will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.</div>
+#### <div style="margin-left:1.5in;margin-right:0in;">Any merge conflicts must be fixed by everyone involved in the PR before merging them into the master branch.</div>
 ### <div style="margin-left:1.05in;margin-right:0in;">Documents</div>
-#### 
-##### 
-###### <div style="margin-left:1.5in;margin-right:0in;">Documents that require simultaneous collaboration will be done in the Google Drive collaboration folder. Once finished, they will be copied over to the GitHub repo’s wiki, where any modifications can be made individually.</div>
-
-
+#### <div style="margin-left:1.5in;margin-right:0in;">Documents that require simultaneous collaboration will be done in the Google Drive collaboration folder. Once finished, they will be copied over to the GitHub repo’s wiki, where any modifications can be made individually.</div>
 
 # <div style="margin-left:0.3in;margin-right:0in;">'''Team Members / Skills Inventory'''</div>
 
@@ -71,8 +62,6 @@ This section will define how the team will be managed. #
 
 <div style="color:#ff0000;"></div># <div style="margin-left:0.3in;margin-right:0in;">'''Team Meetings - Expectations and Responsibilities'''</div>
 
-
-
 <div style="margin-left:0.3in;margin-right:0in;">Twice a week during our class time [Tuesday and Thursday ~4:10-5-10 PM], and it can also be expanded per members’ request.</div>
 
 <div style="margin-left:0.3in;margin-right:0in;">Our team meets online through the Zoom and over the Slack and the shared Google drive to add or modify the documents.</div>
@@ -87,8 +76,6 @@ This section will define how the team will be managed. #
 
 <div style="margin-left:0.3in;margin-right:0in;">Team members are responsible to keep all the documentations up to date by the end of the quarter.</div># <div style="margin-left:0.3in;margin-right:0in;">'''Equal Commitment'''</div>
 
-
-
 <div style="margin-left:0.3in;margin-right:0in;">The team leader will decide how to distribute tasks to each member equally that makes the overall commitment for the team to be equivalent for each member. </div>
 
 <div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div>
@@ -101,8 +88,6 @@ Code created in other branches should be tested to be working and functioning as
 
 The team is limited on time as the quarter ends in June, so the app must be focused on what requirements are in scope. If there are priority tasks to be done, extra work should be avoided as to focus on those tasks.# <div style="margin-left:0.3in;margin-right:0in;">'''Conflict Management Plan'''</div>
 
-
-
 Deliverables will be negotiated during Tuesday meetings and can be adjusted through the week.
 
 Problems and conflicts should first be discussed in the team Slack channel. It is possible that not everything planned will get done every week, but everyone should be making reasonable progress or requesting help if they are stuck. 
@@ -112,10 +97,7 @@ Any stopping communication issues or team conflicts should be resolved by the te
 
 '''Document Work Log:'''
 
-
 ''To assist in assessing the contributions made by the individual team members, the team must complete the table below:''
-
-
 
 {| style="border-spacing:0;width:6.3625in;"
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
