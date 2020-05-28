@@ -55,7 +55,7 @@ This section will define how the team will be managed.
 
 
 
-<div style="color:#ff0000;"></div># <div style="margin-left:0.3in;margin-right:0in;">'''Team Meetings - Expectations and Responsibilities'''</div>
+<div style="color:#ff0000;"></div><div style="margin-left:0.3in;margin-right:0in;">'''Team Meetings - Expectations and Responsibilities'''</div>
 
 <div style="margin-left:0.3in;margin-right:0in;">Twice a week during our class time [Tuesday and Thursday ~4:10-5-10 PM], and it can also be expanded per members’ request.</div><br />
 
@@ -69,7 +69,7 @@ This section will define how the team will be managed.
 
 <div style="margin-left:0.3in;margin-right:0in;">The points of each meeting can be summarized and posted in Slack for reference and for those who may not be able to attend the meetings.</div><br />
 
-<div style="margin-left:0.3in;margin-right:0in;">Team members are responsible to keep all the documentations up to date by the end of the quarter.</div># <div style="margin-left:0.3in;margin-right:0in;">'''Equal Commitment'''</div>
+<div style="margin-left:0.3in;margin-right:0in;">Team members are responsible to keep all the documentations up to date by the end of the quarter.</div><div style="margin-left:0.3in;margin-right:0in;">'''Equal Commitment'''</div>
 
 <div style="margin-left:0.3in;margin-right:0in;">The team leader will decide how to distribute tasks to each member equally that makes the overall commitment for the team to be equivalent for each member. </div>
 
