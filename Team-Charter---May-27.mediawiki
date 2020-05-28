@@ -57,17 +57,17 @@ This section will define how the team will be managed.
 
 <div style="color:#ff0000;"></div># <div style="margin-left:0.3in;margin-right:0in;">'''Team Meetings - Expectations and Responsibilities'''</div>
 
-<div style="margin-left:0.3in;margin-right:0in;">Twice a week during our class time [Tuesday and Thursday ~4:10-5-10 PM], and it can also be expanded per members’ request.</div>
+<div style="margin-left:0.3in;margin-right:0in;">Twice a week during our class time [Tuesday and Thursday ~4:10-5-10 PM], and it can also be expanded per members’ request.</div><br />
 
-<div style="margin-left:0.3in;margin-right:0in;">Our team meets online through the Zoom and over the Slack and the shared Google drive to add or modify the documents.</div>
+<div style="margin-left:0.3in;margin-right:0in;">Our team meets online through the Zoom and over the Slack and the shared Google drive to add or modify the documents.</div><br />
 
-<div style="margin-left:0.3in;margin-right:0in;">The team will try to share all the necessary documents on Google Drive. Meetings on Zoom are not recorded unless necessary, such as for an in-depth demo. The Google Drive will be used for collaborative documents. After a document is finished then it can be copied to the wiki for Phil to review it. When updating documents please update the Google Drive version first and then when it is ready for Phil to review it can be copied.</div>
+<div style="margin-left:0.3in;margin-right:0in;">The team will try to share all the necessary documents on Google Drive. Meetings on Zoom are not recorded unless necessary, such as for an in-depth demo. The Google Drive will be used for collaborative documents. After a document is finished then it can be copied to the wiki for Phil to review it. When updating documents please update the Google Drive version first and then when it is ready for Phil to review it can be copied.</div><br />
 
-<div style="margin-left:0.3in;margin-right:0in;">Attendance at meetings is not mandatory, but the team should upload all deliverables on time and keep an eye on Slack notifications on Sunday evening in case there are problems with merges, questions about documentation, or issues with uploading an assignment.</div>
+<div style="margin-left:0.3in;margin-right:0in;">Attendance at meetings is not mandatory, but the team should upload all deliverables on time and keep an eye on Slack notifications on Sunday evening in case there are problems with merges, questions about documentation, or issues with uploading an assignment.</div><br />
 
-<div style="margin-left:0.3in;margin-right:0in;">During each meeting, the leader will go through all the topics and specify each member certain tasks and duties. The members will take notes and follow directions and add things if required.</div>
+<div style="margin-left:0.3in;margin-right:0in;">During each meeting, the leader will go through all the topics and specify each member certain tasks and duties. The members will take notes and follow directions and add things if required.</div><br />
 
-<div style="margin-left:0.3in;margin-right:0in;">The points of each meeting can be summarized and posted in Slack for reference and for those who may not be able to attend the meetings.</div>
+<div style="margin-left:0.3in;margin-right:0in;">The points of each meeting can be summarized and posted in Slack for reference and for those who may not be able to attend the meetings.</div><br />
 
 <div style="margin-left:0.3in;margin-right:0in;">Team members are responsible to keep all the documentations up to date by the end of the quarter.</div># <div style="margin-left:0.3in;margin-right:0in;">'''Equal Commitment'''</div>
 
@@ -75,7 +75,7 @@ This section will define how the team will be managed.
 
 <div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div>
 
-<div style="margin-left:0in;margin-right:0in;">'''6. Quality expectations'''</div>
+<div style="margin-left:0in;margin-right:0in;">'''Quality expectations'''</div>
 
 The team’s goals are to develop a prototype in 4 weeks of the basic functionality and to have minimum necessary documentation. Questions and problems should be communicated in the Slack channel and/or at team meetings within a reasonable amount of time for other team members to help with questions or problems.
 
@@ -136,11 +136,11 @@ Any stopping communication issues or team conflicts should be resolved by the te
 || <span style="color:#ff0000;">''Brett''</span>
 || <span style="color:#ff0000;">''Miguel''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| ''e) Change management for code''
+|| ''Change management for code''
 || <span style="color:#ff0000;">''Angelique''</span>
 || <span style="color:#ff0000;">''Brett''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| ''f) Other change management''
+|| ''Other change management''
 || <span style="color:#ff0000;">''Austin''</span>
 || <span style="color:#ff0000;">''Brett''</span>
 |- style="border:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
