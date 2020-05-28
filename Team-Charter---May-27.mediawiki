@@ -21,7 +21,7 @@
 
 
 
-'''Project statement: '''Thumbtack provides a way for users to record GPS coordinates from a mobile device’s GPS sensor to local storage and to record notes that are associated with those coordinates. The app also can query the a maps API to retrieve and display a map of the area near the GPS coordinates. Already recorded locations and their notes can be accessed, modified, and deleted.
+'''Project statement: '''Thumbtack provides a way for users to record GPS coordinates from a mobile device’s GPS sensor to local storage and to record notes that are associated with those coordinates. The app also can query the a maps API to retrieve and display a map of the area near the GPS coordinates. Already recorded locations and their notes can be accessed, modified, and deleted.<br />
 
 '''Scope: '''The application will be written in JavaScript using React Native and will be written primary for Android and can also run on iOS. Data service to access a maps API is required. This project will end at the end of spring quarter.
 
