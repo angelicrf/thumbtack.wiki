@@ -26,16 +26,13 @@
 '''Scope: '''The application will be written in JavaScript using React Native and will be written primary for Android and can also run on iOS. Data service to access a maps API is required. This project will end at the end of spring quarter.
 
 '''Scale: '''The Thumbtack app is simple but should be able to work anywhere in the world where it is possible for a mobile device to get GPS coordinates and a data connection to the maps API.# <div style="margin-left:0.3in;margin-right:0in;">'''Team Management Plan'''</div>
-
-
-
 This section will define how the team will be managed. 
-## <div style="margin-left:0.8752in;margin-right:0in;">Team Leadership: Austin will be the team leader for the entire project.</div>
-## <div style="margin-left:0.8752in;margin-right:0in;">Task Assignments: Tasks will be assigned and distributed evenly based on the student’s experience/skills and workload.</div>
-## <div style="margin-left:0.8752in;margin-right:0in;">Communication Platforms: Slack for instant messaging, Google Drive for documentation in progress, GitHub for the team wiki and code versioning.</div>
-## <div style="margin-left:0.8752in;margin-right:0in;">Documentation:</div>
-<div style="margin-left:1.15in;margin-right:0in;">All documentation for each following deadline by individuals must be finished by Sunday at around 7pm and shared in the Google Drive folder. Angelique (code) and Brett (documentation) will organize the files and submit them to the team wiki by Sunday the deadline. One of the team members, or ''all'' of the team members if the Canvas assignment requires it, will submit the team’s deliverables to Phil by Sunday before the deadline.</div># 
-<div style="margin-left:0.8752in;margin-right:0in;">Change Management: </div>
+# <div style="margin-left:0.8752in;margin-right:0in;">Team Leadership: Austin will be the team leader for the entire project.</div>
+# <div style="margin-left:0.8752in;margin-right:0in;">Task Assignments: Tasks will be assigned and distributed evenly based on the student’s experience/skills and workload.</div>
+# <div style="margin-left:0.8752in;margin-right:0in;">Communication Platforms: Slack for instant messaging, Google Drive for documentation in progress, GitHub for the team wiki and code versioning.</div>
+# <div style="margin-left:0.8752in;margin-right:0in;">Documentation:</div>
+#<div style="margin-left:1.15in;margin-right:0in;">All documentation for each following deadline by individuals must be finished by Sunday at around 7pm and shared in the Google Drive folder. Angelique (code) and Brett (documentation) will organize the files and submit them to the team wiki by Sunday the deadline. One of the team members, or ''all'' of the team members if the Canvas assignment requires it, will submit the team’s deliverables to Phil by Sunday before the deadline.</div># 
+#<div style="margin-left:0.8752in;margin-right:0in;">Change Management: </div>
 ### <div style="margin-left:1.05in;margin-right:0in;">Git</div>
 #### <div style="margin-left:1.5in;margin-right:0in;">At the start of each milestone, the developers should write code in a new branch based on the master branch. The new branch should be named in the following format: “feature/name-of-task”.</div>
 #### <div style="margin-left:1.5in;margin-right:0in;">After each person is finished with their code, they should update the project board accordingly and submit a pull request on GitHub. Everyone must finish their branch by the task’s set milestone deadline. Angelique or any developers from the team that are assigned to review the pull request will merge the code into the appropriate branch for the milestone after the PRs have been reviewed.</div>
