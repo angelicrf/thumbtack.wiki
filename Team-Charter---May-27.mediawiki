@@ -69,11 +69,13 @@ This section will define how the team will be managed.
 
 <div style="margin-left:0.3in;margin-right:0in;">The points of each meeting can be summarized and posted in Slack for reference and for those who may not be able to attend the meetings.</div><br />
 
-<div style="margin-left:0.3in;margin-right:0in;">Team members are responsible to keep all the documentations up to date by the end of the quarter.</div><div style="margin-left:0.3in;margin-right:0in;">'''Equal Commitment'''</div>
+<div style="margin-left:0.3in;margin-right:0in;">Team members are responsible to keep all the documentations up to date by the end of the quarter.</div><br />
+
+<div style="margin-left:0.3in;margin-right:0in;">'''Equal Commitment'''</div>
 
 <div style="margin-left:0.3in;margin-right:0in;">The team leader will decide how to distribute tasks to each member equally that makes the overall commitment for the team to be equivalent for each member. </div>
 
-<div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div></br>
+<div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div></br></br>
 
 <div style="margin-left:0in;margin-right:0in;">'''Quality expectations'''</div>
 
