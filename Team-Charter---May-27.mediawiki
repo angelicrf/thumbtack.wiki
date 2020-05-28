@@ -21,7 +21,7 @@
 
 
 
-'''Project statement: '''Thumbtack provides a way for users to record GPS coordinates from a mobile device’s GPS sensor to local storage and to record notes that are associated with those coordinates. The app also can query the a maps API to retrieve and display a map of the area near the GPS coordinates. Already recorded locations and their notes can be accessed, modified, and deleted.<br />
+'''Project statement: '''Thumbtack provides a way for users to record GPS coordinates from a mobile device’s GPS sensor to local storage and to record notes that are associated with those coordinates. The app also can query the a maps API to retrieve and display a map of the area near the GPS coordinates. Already recorded locations and their notes can be accessed, modified, and deleted.<br /><br />
 
 '''Scope: '''The application will be written in JavaScript using React Native and will be written primary for Android and can also run on iOS. Data service to access a maps API is required. This project will end at the end of spring quarter.
 
@@ -75,7 +75,7 @@ This section will define how the team will be managed.
 
 <div style="margin-left:0.3in;margin-right:0in;">The team leader will decide how to distribute tasks to each member equally that makes the overall commitment for the team to be equivalent for each member. </div>
 
-<div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div></br></br>
+<div style="margin-left:0.3in;margin-right:0in;">As required by the class, each member is required to make a work log showing her/his commitment per week explaining the amount of time they spent to perform their assigned tasks. This document can be used as a proof of each member's level of commitment, time, and effort.</div><br /><br />
 
 <div style="margin-left:0in;margin-right:0in;">'''Quality expectations'''</div>
 
