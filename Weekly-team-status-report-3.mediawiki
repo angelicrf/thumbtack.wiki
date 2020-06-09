@@ -272,13 +272,13 @@
 || Hours Worked
 || Name 
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| unknown
+|| 6 hours
 || Angelique: research/implement global state, Google Maps static API, and embedded local database
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || unknown
 || Austin: create UI & components based on the prototype
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| unknown
+|| 10 hours
 || Miguel: Combine implementations of map, DB, and UI together:
 Implement react-maps, react and react-native-local-mongodb into components Locations and NewLocation. Refactor Home components as Map to output a map component.
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
