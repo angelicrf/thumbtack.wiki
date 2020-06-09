@@ -332,7 +332,7 @@ Implement react-maps, react and react-native-local-mongodb into components Locat
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 1
 || Combine implementations of map, DB, and UI together
-|| 0
+|| 50
 || Miguel
 || 
 || 6/2
