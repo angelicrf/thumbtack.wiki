@@ -1,11 +1,15 @@
 -----------------------------
 Week 1 status report
+
+
 <img src=https://user-images.githubusercontent.com/1623983/83300352-b3ba4f80-a1ac-11ea-9d1a-27ad6dba6400.png>
 <img src=https://user-images.githubusercontent.com/1623983/83300377-b87f0380-a1ac-11ea-963f-83a3ff4e6c7c.png>
 <img src=https://user-images.githubusercontent.com/1623983/83300397-c2a10200-a1ac-11ea-81d7-d7673bbca19e.png>
 
 -----------------------------
 Week 2 status report
+
+
 1 <div style="margin-left:0.25in;margin-right:0in;">'''Staffing'''</div>
 
 
@@ -376,6 +380,8 @@ Austin
 <div style="margin-left:0in;margin-right:0in;"></div>
 -----------------------------
 Week 3 status report
+
+
 1 <div style="margin-left:0.25in;margin-right:0in;">'''Staffing'''</div>
 
 
