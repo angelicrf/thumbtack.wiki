@@ -275,7 +275,7 @@
 || 6 hours
 || Angelique: research/implement global state, Google Maps static API, and embedded local database
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| unknown
+|| 8
 || Austin: create UI & components based on the prototype
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 10 hours
