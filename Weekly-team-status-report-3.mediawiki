@@ -212,16 +212,14 @@
 || 101-3-G
 || New begin branch
 || 5/26
-|| Angelique,
-
-Austin
+|| Angelique, Austin
 || New pull request to close GitHub issue #2
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 101-3-D
 || ERD
 || 5/30
 || Angelique
-|| 
+||
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 201
 || Mockups
@@ -233,13 +231,30 @@ Austin
 || TOR diagram
 || 5/30
 || Brett
-|| Not reviewed
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 203
 || CRC diagram
 || 5/29
 || Brett
-|| Not reviewed
+|| done
+|- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
+|| 301
+|| Research/basic implementation of an embedded local database
+|| 6/8
+|| Angelique
+|| done
+|- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
+|| 302
+|| Research/Basic Implementation of Google Maps Static API
+|| 6/8
+|| Angelique and Miguel
+|| done
+|- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
+|| 303
+|| Create UI & components based on the Prototype
+|| 6/8
+|| Austin
+|| done
 |-
 |}
 <div style="margin-left:0in;margin-right:0in;"></div>
@@ -258,9 +273,6 @@ Austin
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || unknown
 || Angelique: research/implement global state, Google Maps static API, and embedded local database
-|- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| unknown
-|| Austin: create list of requirements/features and/or light mockups
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || unknown
 || Austin: create UI & components based on the prototype
