@@ -343,7 +343,7 @@ Implement react-maps, react and react-native-local-mongodb into components Locat
 || 0%
 || Brett
 ||
-|| 6/8
+|| 6/9
 || 6/15
 |-
 |}
