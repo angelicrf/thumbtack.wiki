@@ -1,3 +1,4 @@
+## Root directory
 **Index.js**
 		Collaborator:  EditLocation.js
 		Collaborator: PermissionPrompt.js
