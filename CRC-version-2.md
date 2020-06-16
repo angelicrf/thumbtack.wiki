@@ -1,8 +1,12 @@
 ## Root directory
 **Index.js**
+
 		Collaborator:  EditLocation.js
+
 		Collaborator: PermissionPrompt.js
+
 		Collaborator: LocationBottomTabNav.js
+
 		Responsibility: display the permissions prompt, bottom tab with icons for listing and 
 			saving locations, and the map that can be manipulated by the user.
 			SRC
