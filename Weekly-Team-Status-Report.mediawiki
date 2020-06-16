@@ -737,10 +737,6 @@ Implement react-maps, react and react-native-local-mongodb into components Locat
 -----------------------------
 Week 4 status report
 
-
-Week 3 status report
-
-
 1 <div style="margin-left:0.25in;margin-right:0in;">'''Staffing'''</div>
 
 
