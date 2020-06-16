@@ -303,7 +303,7 @@ Implement react-maps, react and react-native-local-mongodb into components Locat
 || Angelique: rerender the location component
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 10 hours
-|| Austin: "Fix map re-render bug, rework permission prompt, pass selected location to EditLocation, rework ApproximateAddress & LocationFormInputs & Map for edit capability, implement save and delete via EditLocation, reorganize source code files, remove iOS (only doing Android), DB logic in LocationService, update app name, fix other bugs"
+|| Austin: Fix map re-render bug, rework permission prompt, pass selected location to EditLocation, rework ApproximateAddress & LocationFormInputs & Map for edit capability, implement save and delete via EditLocation, reorganize source code files, remove iOS (only doing Android), DB logic in LocationService, update app name, fix other bugs
 |-
 |}
 <div style="margin-left:0in;margin-right:0in;"></div>6 <div style="margin-left:0.25in;margin-right:0in;">'''Problems encountered or potential problems expected:'''</div>
