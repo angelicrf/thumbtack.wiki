@@ -253,18 +253,21 @@ Week 3 status report
 || Hours Worked
 || Name 
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| 6 hours
-|| Angelique: research/implement global state, Google Maps static API, and embedded local database
+|| Unknown
+|| Austin: approximate address
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| 8
-|| Austin: create UI & components based on the prototype
+|| Unknown
+|| Everyone: Look over: test and make sure everything works and looks good
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 10 hours
 || Miguel: Combine implementations of map, DB, and UI together:
 Implement react-maps, react and react-native-local-mongodb into components Locations and NewLocation. Refactor Home components as Map to output a map component.
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| 1 hour
-|| Brett: team status report 3
+|| 30 minutes
+|| Brett: team status report 4
+|- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
+|| 2 hours
+|| Brett: finalize docs
 |-
 |}
 <div style="margin-left:0in;margin-right:0in;"></div>6 <div style="margin-left:0.25in;margin-right:0in;">'''Problems encountered or potential problems expected:'''</div>
@@ -313,20 +316,12 @@ Implement react-maps, react and react-native-local-mongodb into components Locat
 || End
 |- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
 || 1
-|| Combine implementations of map, DB, and UI together
+|| Final presentation
 || 50
-|| Miguel
+|| Everyone
 || 
-|| 6/2
 || 6/15
-|- style="border-top:0.5pt solid #000000;border-bottom:none;border-left:0.5pt solid #000000;border-right:0.5pt solid #000000;padding-top:0in;padding-bottom:0in;padding-left:0.075in;padding-right:0.075in;"
-|| 2
-|| Final documents
-|| 0%
-|| Brett
-||
-|| 6/9
-|| 6/15
+|| 6/18
 |-
 |}
 <div style="margin-left:0in;margin-right:0in;"></div>
