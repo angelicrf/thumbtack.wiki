@@ -16,15 +16,15 @@ Responsibility: display the permissions prompt, bottom tab with icons for listin
 
 Collaborator: Geocoder from ‘react-native-geocoder’
 
-Responsibility: get approximate street address from longitude and latitude
+Responsibility: get approximate street address from longitude and latitude and displays it
 
 **CoordinateInfo.js**
 
-Responsbility: Views for date located, longitude,and latitude
+Responsbility: reusable view component for date located, longitude,and latitude
 
 **LocationFormInputs.js**
 
-Responsibility: views for the location form
+Responsibility: reusable view component for the location form
 
 **LocationBottomTabNav.js**
 
@@ -38,7 +38,7 @@ Responsibility: Create the bottom tab buttons for locations and new location.
 
 Collaborator: Mapview{Marker, PROVIDER_GOOGLE} from react-native-maps.
 
-Responsibility: display maps
+Responsibility: displays a map with marker support
 
 ### Screens
 
@@ -58,7 +58,7 @@ Collaborator: Map.js
 
 Collaborator: LocationService.js
 
-Responsibility: set name, notes, latitude, longitude, and location ID for a selected location. Clear a selected location when deselecting a marker.
+Responsibility: Allows the user to browse saved locations and select one to view and edit. Clear a selected location when deselecting a marker.
 
 **NewLocation.js**
 
@@ -78,9 +78,9 @@ Responsibility: get the latitude and longitude for a new location and get the ti
 
 **PermissionsPrompt.js**
 
-Responsibility: getpermission to use device’s fine location.
-
 Collaborator: PermissionsAndroid from “react-native”
+
+Responsibility: Get permission to use device’s fine location/GPS sensor.
 
 ### Styles
 **global.js**
@@ -90,11 +90,13 @@ Responsibility: this creates a stylesheet. Collaborator:{stylesheet} from react-
 ### Models
 **Location.js**
 
-Responsibility: this exports a class called Location that contains a constructor for a note’s name, notes, longitude, latitude, date, and approxAddress. Collaborator: no imports, but exports to LocationBottomTabNav
+Collaborator: no imports
+
+Responsibility: this exports a class called Location that contains a constructor for a note’s name, notes, longitude, latitude, date, and approxAddress. Used for strict creation of new locations for insertion to DB.
 
 ### Services
 **LocationService.js, class LocationSerivce**
 
-Responsibility: save and read data from MongoDB.
+Responsibility: save and read data from local datastore.
 
 Collaborator: Datastore from react-native-local-mongodb.
